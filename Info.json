@@ -1,0 +1,14 @@
+{
+  "Dependencies": null,"Name":"autoZxExplore",
+"DisplayName":"自动历练管理",
+"GameVersion":1.20,
+"Version":0.2,
+"Desc":"[作者]\r\n    【CN】张条子\r\n[简介]\r\n                                自动历练管理\n简介:\n选择地点后可以点击历练即可自动历练\n代传：【CN】张条子\n\n 使用：\n1、建造门派建筑中【历练中心】\n2、选择地点后点击历练",
+"Author":"NsError",
+"UIPackage":"UI/ZxExplore",
+"ID":"1859425768",
+"Flag":773568646,
+"Tags":["Usability",
+"ExcludeRealmsHeaven"],
+"IncreasedDesc":"V0.2:\n1修复无法取消历练\n2取消真仙境界可以历练\nV0.1:\n初始版本,\n\n\n后续版本持续更新",
+"IsInsideCreat":false}
