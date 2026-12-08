@@ -2,7 +2,7 @@
   "Dependencies": null,"Name":"autoZxExplore",
 "DisplayName":"自动历练管理",
 "GameVersion":1.20,
-"Version":0.2,
+"Version":"0.2.1",
 "Desc":"[作者]\r\n    【CN】张条子\r\n[简介]\r\n                                自动历练管理\n简介:\n选择地点后可以点击历练即可自动历练\n代传：【CN】张条子\n\n 使用：\n1、建造门派建筑中【历练中心】\n2、选择地点后点击历练",
 "Author":"NsError",
 "UIPackage":"UI/ZxExplore",
